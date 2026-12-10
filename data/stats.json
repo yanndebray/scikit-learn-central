@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-09T20:15:17Z",
+  "updated_at": "2026-12-10T22:10:19Z",
   "packages": {
     "scikit-learn": {
       "github": {
-        "stars": 68544,
-        "forks": 27780,
-        "watchers": 2145,
-        "open_issues": 2184,
-        "last_commit": "2026-12-09T19:14:26Z",
-        "latest_release": "1.9.1",
-        "latest_release_date": "2026-09-11T09:38:12Z"
+        "stars": 68549,
+        "forks": 27781,
+        "watchers": 2138,
+        "open_issues": 2189,
+        "last_commit": "2026-12-10T16:15:59Z",
+        "latest_release": "1.10.0",
+        "latest_release_date": "2026-12-10T07:10:44Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 8523546,
-          "last_week": 58642139,
-          "last_month": 235362919
+          "last_day": 8054466,
+          "last_week": 57711014,
+          "last_month": 235253120
         },
         "version": "1.10.0",
         "requires_python": ">=3.12",
@@ -23,7 +23,7 @@
         "release_date": "2026-12-09T17:57:48"
       },
       "codecov": {
-        "coverage": 98.44,
+        "coverage": 98.45,
         "active": true,
         "branch": "main"
       }
@@ -33,16 +33,16 @@
         "stars": 1677,
         "forks": 304,
         "watchers": 20,
-        "open_issues": 152,
-        "last_commit": "2026-12-09T14:11:10Z",
+        "open_issues": 150,
+        "last_commit": "2026-12-10T13:38:44Z",
         "latest_release": "0.12.0",
         "latest_release_date": "2026-11-24T10:29:26Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 11476,
-          "last_week": 72263,
-          "last_month": 348086
+          "last_day": 13066,
+          "last_week": 75063,
+          "last_month": 350703
         },
         "version": "0.12.0",
         "requires_python": ">=3.11",
@@ -60,16 +60,16 @@
         "stars": 687,
         "forks": 151,
         "watchers": 9,
-        "open_issues": 147,
-        "last_commit": "2026-12-09T16:19:42Z",
+        "open_issues": 149,
+        "last_commit": "2026-12-10T14:20:48Z",
         "latest_release": "skore/0.29.1",
         "latest_release_date": "2026-11-01T09:53:38Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 121,
-          "last_week": 1017,
-          "last_month": 5862
+          "last_day": 510,
+          "last_week": 1324,
+          "last_month": 5907
         },
         "version": "0.29.1",
         "requires_python": "<3.15,>=3.11.4",
@@ -77,14 +77,14 @@
         "release_date": "2026-11-01T11:29:35"
       },
       "codecov": {
-        "coverage": 97.41,
+        "coverage": 97.5,
         "active": true,
         "branch": "main"
       }
     },
     "feature-engine": {
       "github": {
-        "stars": 2300,
+        "stars": 2301,
         "forks": 398,
         "watchers": 31,
         "open_issues": 104,
@@ -94,9 +94,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 5833,
-          "last_week": 49257,
-          "last_month": 205440
+          "last_day": 8277,
+          "last_week": 47837,
+          "last_month": 208300
         },
         "version": "1.9.4",
         "requires_python": ">=3.9.0",
@@ -111,19 +111,19 @@
     },
     "category-encoders": {
       "github": {
-        "stars": 2511,
+        "stars": 2512,
         "forks": 446,
         "watchers": 33,
-        "open_issues": 16,
-        "last_commit": "2026-12-07T02:27:32Z",
+        "open_issues": 15,
+        "last_commit": "2026-12-10T20:01:32Z",
         "latest_release": "v2.13.0",
         "latest_release_date": "2026-12-06T22:10:37Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 51782,
-          "last_week": 374679,
-          "last_month": 1572098
+          "last_day": 59057,
+          "last_week": 361786,
+          "last_month": 1570887
         },
         "version": "2.13.0",
         "requires_python": ">=3.11",
@@ -133,19 +133,19 @@
     },
     "xgboost": {
       "github": {
-        "stars": 29072,
-        "forks": 9012,
-        "watchers": 893,
-        "open_issues": 462,
-        "last_commit": "2026-12-09T17:20:14Z",
+        "stars": 29069,
+        "forks": 9014,
+        "watchers": 890,
+        "open_issues": 465,
+        "last_commit": "2026-12-10T15:40:48Z",
         "latest_release": "v3.4.2",
         "latest_release_date": "2026-09-15T08:31:52Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 1165173,
-          "last_week": 7522170,
-          "last_month": 31735105
+          "last_day": 1144702,
+          "last_week": 7490524,
+          "last_month": 31685597
         },
         "version": "3.4.1",
         "requires_python": ">=3.12",
@@ -160,7 +160,7 @@
     },
     "lightgbm": {
       "github": {
-        "stars": 19063,
+        "stars": 19069,
         "forks": 4128,
         "watchers": 415,
         "open_issues": 559,
@@ -170,9 +170,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 928537,
-          "last_week": 6045502,
-          "last_month": 24896084
+          "last_day": 856615,
+          "last_week": 5924769,
+          "last_month": 24865944
         },
         "version": "4.7.0",
         "requires_python": ">=3.10",
@@ -183,18 +183,18 @@
     "catboost": {
       "github": {
         "stars": 9238,
-        "forks": 1367,
+        "forks": 1366,
         "watchers": 183,
         "open_issues": 770,
-        "last_commit": "2026-12-09T09:29:10Z",
+        "last_commit": "2026-12-10T20:59:45Z",
         "latest_release": "v1.2.10",
         "latest_release_date": "2026-02-19T12:38:26Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 226800,
-          "last_week": 1425198,
-          "last_month": 7616337
+          "last_day": 219481,
+          "last_week": 1405447,
+          "last_month": 7571556
         },
         "version": "1.2.10",
         "summary": "CatBoost Python Package",
@@ -213,9 +213,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 13812,
-          "last_week": 102344,
-          "last_month": 434201
+          "last_day": 14151,
+          "last_week": 93652,
+          "last_month": 423876
         },
         "version": "3.5.0",
         "requires_python": ">=3.11",
@@ -233,9 +233,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 400,
-          "last_week": 2929,
-          "last_month": 12225
+          "last_day": 456,
+          "last_week": 2693,
+          "last_month": 12128
         },
         "version": "0.5",
         "requires_python": ">=3.9",
@@ -245,19 +245,19 @@
     },
     "imbalanced-learn": {
       "github": {
-        "stars": 7144,
-        "forks": 1399,
+        "stars": 7146,
+        "forks": 1400,
         "watchers": 134,
-        "open_issues": 122,
+        "open_issues": 123,
         "last_commit": "2026-06-29T16:33:16Z",
         "latest_release": "0.14.2",
         "latest_release_date": "2026-06-07T21:53:39Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 145424,
-          "last_week": 1187291,
-          "last_month": 5299905
+          "last_day": 146286,
+          "last_week": 1150340,
+          "last_month": 5238696
         },
         "version": "0.14.2",
         "requires_python": ">=3.10",
@@ -272,7 +272,7 @@
     },
     "shap": {
       "github": {
-        "stars": 25914,
+        "stars": 25920,
         "forks": 3829,
         "watchers": 238,
         "open_issues": 1047,
@@ -282,9 +282,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 375078,
-          "last_week": 2344203,
-          "last_month": 9726058
+          "last_day": 363326,
+          "last_week": 2325213,
+          "last_month": 9729693
         },
         "version": "0.54.1",
         "requires_python": ">=3.12",
@@ -299,9 +299,9 @@
     },
     "optuna": {
       "github": {
-        "stars": 15171,
-        "forks": 1494,
-        "watchers": 144,
+        "stars": 15169,
+        "forks": 1498,
+        "watchers": 138,
         "open_issues": 26,
         "last_commit": "2026-12-09T03:31:12Z",
         "latest_release": "v5.1.0",
@@ -309,9 +309,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 564760,
-          "last_week": 3792109,
-          "last_month": 15182326
+          "last_day": 550429,
+          "last_week": 3714612,
+          "last_month": 15218915
         },
         "version": "5.1.0",
         "requires_python": ">=3.10",
@@ -326,7 +326,7 @@
     },
     "pyod": {
       "github": {
-        "stars": 10121,
+        "stars": 10122,
         "forks": 1527,
         "watchers": 143,
         "open_issues": 214,
@@ -336,9 +336,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 157528,
-          "last_week": 786485,
-          "last_month": 3234409
+          "last_day": 145963,
+          "last_week": 813131,
+          "last_month": 3251663
         },
         "version": "3.6.9",
         "requires_python": ">=3.9",
@@ -356,15 +356,15 @@
         "forks": 214,
         "watchers": 13,
         "open_issues": 18,
-        "last_commit": "2026-12-09T18:27:05Z",
+        "last_commit": "2026-12-10T17:22:34Z",
         "latest_release": "v0.27.0",
         "latest_release_date": "2026-11-11T16:44:43Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 2868,
-          "last_week": 21072,
-          "last_month": 90401
+          "last_day": 5107,
+          "last_week": 22994,
+          "last_month": 92932
         },
         "version": "0.27.0",
         "requires_python": ">=3.10",
@@ -379,19 +379,19 @@
     },
     "aeon": {
       "github": {
-        "stars": 1488,
-        "forks": 387,
+        "stars": 1490,
+        "forks": 388,
         "watchers": 18,
-        "open_issues": 291,
+        "open_issues": 294,
         "last_commit": "2026-12-09T18:09:22Z",
         "latest_release": "v1.6.0",
         "latest_release_date": "2026-09-18T16:13:58Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 1507,
-          "last_week": 11771,
-          "last_month": 56772
+          "last_day": 1634,
+          "last_week": 11270,
+          "last_month": 53503
         },
         "version": "1.6.0",
         "requires_python": "<3.15,>=3.11",
@@ -399,7 +399,7 @@
         "release_date": "2026-09-18T19:25:52"
       },
       "codecov": {
-        "coverage": 93.74,
+        "coverage": 93.75,
         "active": true,
         "branch": "main"
       }
@@ -416,9 +416,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 9370,
-          "last_week": 50478,
-          "last_month": 238033
+          "last_day": 7193,
+          "last_week": 50240,
+          "last_month": 234745
         },
         "version": "0.10.0",
         "requires_python": ">=3.10",
@@ -434,18 +434,18 @@
     "sktime": {
       "github": {
         "stars": 10119,
-        "forks": 2647,
+        "forks": 2650,
         "watchers": 109,
-        "open_issues": 3047,
-        "last_commit": "2026-12-06T15:03:30Z",
+        "open_issues": 3060,
+        "last_commit": "2026-12-10T21:41:36Z",
         "latest_release": "v1.3.0",
         "latest_release_date": "2026-11-08T23:46:01Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 34523,
-          "last_week": 161590,
-          "last_month": 671626
+          "last_day": 30617,
+          "last_week": 167035,
+          "last_month": 680251
         },
         "version": "1.3.0",
         "requires_python": "<3.16,>=3.11",
@@ -460,8 +460,8 @@
     },
     "river": {
       "github": {
-        "stars": 6174,
-        "forks": 854,
+        "stars": 6176,
+        "forks": 855,
         "watchers": 80,
         "open_issues": 93,
         "last_commit": "2026-12-08T23:16:00Z",
@@ -470,9 +470,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 7333,
-          "last_week": 46837,
-          "last_month": 207817
+          "last_day": 5819,
+          "last_week": 43860,
+          "last_month": 204984
         },
         "version": "0.27.0",
         "requires_python": ">=3.11",
@@ -497,9 +497,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 14053,
-          "last_week": 106437,
-          "last_month": 429356
+          "last_day": 11044,
+          "last_week": 93178,
+          "last_month": 430310
         },
         "version": "0.28.0",
         "requires_python": ">=3.11",
@@ -514,19 +514,19 @@
     },
     "umap-learn": {
       "github": {
-        "stars": 8350,
-        "forks": 904,
+        "stars": 8352,
+        "forks": 903,
         "watchers": 122,
         "open_issues": 535,
-        "last_commit": "2026-12-09T04:51:50Z",
+        "last_commit": "2026-12-10T21:36:18Z",
         "latest_release": "release-0.6.0",
         "latest_release_date": "2026-11-10T13:12:44Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 321030,
-          "last_week": 1727512,
-          "last_month": 7608166
+          "last_day": 300567,
+          "last_week": 1734435,
+          "last_month": 7612362
         },
         "version": "0.6.0",
         "requires_python": ">=3.10",
@@ -548,9 +548,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 3066,
-          "last_week": 40127,
-          "last_month": 113835
+          "last_day": 2230,
+          "last_week": 17872,
+          "last_month": 112315
         },
         "version": "0.24.0",
         "requires_python": ">=3.11",
@@ -566,18 +566,18 @@
     "mlxtend": {
       "github": {
         "stars": 5197,
-        "forks": 957,
+        "forks": 958,
         "watchers": 113,
-        "open_issues": 278,
+        "open_issues": 280,
         "last_commit": "2026-11-13T21:41:47Z",
         "latest_release": "v0.25.0",
         "latest_release_date": "2026-06-06T12:32:38Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 25696,
-          "last_week": 150120,
-          "last_month": 664573
+          "last_day": 24219,
+          "last_week": 148796,
+          "last_month": 661034
         },
         "version": "0.25.0",
         "requires_python": ">=3.11",
@@ -592,19 +592,19 @@
     },
     "mlflow": {
       "github": {
-        "stars": 29163,
-        "forks": 6730,
-        "watchers": 347,
-        "open_issues": 2336,
-        "last_commit": "2026-12-09T19:31:27Z",
+        "stars": 29181,
+        "forks": 6731,
+        "watchers": 344,
+        "open_issues": 2356,
+        "last_commit": "2026-12-10T19:22:58Z",
         "latest_release": "v3.18.1",
         "latest_release_date": "2026-12-09T06:45:37Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 812295,
-          "last_week": 5574292,
-          "last_month": 24672157
+          "last_day": 794947,
+          "last_week": 5355518,
+          "last_month": 24655233
         },
         "version": "3.18.1",
         "requires_python": ">=3.10",
@@ -629,9 +629,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 2504,
-          "last_week": 15228,
-          "last_month": 62400
+          "last_day": 2335,
+          "last_week": 14945,
+          "last_month": 62686
         },
         "version": "0.9.10",
         "requires_python": ">=3.10",
@@ -651,9 +651,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 617179,
-          "last_week": 4198212,
-          "last_month": 18456159
+          "last_day": 596855,
+          "last_week": 3995224,
+          "last_month": 18473638
         },
         "version": "0.16.0",
         "requires_python": ">=3.9",
@@ -668,7 +668,7 @@
     },
     "interpret": {
       "github": {
-        "stars": 7003,
+        "stars": 7005,
         "forks": 807,
         "watchers": 141,
         "open_issues": 55,
@@ -678,9 +678,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 3297,
-          "last_week": 49130,
-          "last_month": 185751
+          "last_day": 4246,
+          "last_week": 41379,
+          "last_month": 185765
         },
         "version": "0.7.8",
         "summary": "Fit interpretable models. Explain blackbox machine learning.",
@@ -694,7 +694,7 @@
     },
     "auto-sklearn": {
       "github": {
-        "stars": 8148,
+        "stars": 8149,
         "forks": 1323,
         "watchers": 206,
         "open_issues": 204,
@@ -704,9 +704,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 106,
-          "last_week": 919,
-          "last_month": 4389
+          "last_day": 96,
+          "last_week": 864,
+          "last_month": 4067
         },
         "version": "0.15.0",
         "requires_python": ">=3.7",
@@ -731,9 +731,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 6051,
-          "last_week": 32595,
-          "last_month": 139644
+          "last_day": 5817,
+          "last_week": 32631,
+          "last_month": 140867
         },
         "version": "1.4.0",
         "requires_python": ">=3.10",
@@ -743,19 +743,19 @@
     },
     "fairlearn": {
       "github": {
-        "stars": 2315,
-        "forks": 554,
+        "stars": 2317,
+        "forks": 556,
         "watchers": 38,
-        "open_issues": 139,
-        "last_commit": "2026-12-06T19:18:04Z",
+        "open_issues": 138,
+        "last_commit": "2026-12-09T20:17:35Z",
         "latest_release": "v0.15.0",
         "latest_release_date": "2026-10-12T05:16:21Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 6236,
-          "last_week": 35370,
-          "last_month": 138639
+          "last_day": 3667,
+          "last_week": 34195,
+          "last_month": 137289
         },
         "version": "0.15.0",
         "requires_python": ">=3.11",
@@ -770,7 +770,7 @@
     },
     "hazardous": {
       "github": {
-        "stars": 122,
+        "stars": 123,
         "forks": 23,
         "watchers": 8,
         "open_issues": 13,
@@ -779,8 +779,8 @@
       "pypi": {
         "downloads": {
           "last_day": 6,
-          "last_week": 76,
-          "last_month": 293
+          "last_week": 71,
+          "last_month": 291
         },
         "version": "0.2.0",
         "requires_python": ">=3.10",
@@ -793,16 +793,16 @@
         "stars": 46,
         "forks": 20,
         "watchers": 4,
-        "open_issues": 205,
-        "last_commit": "2026-12-09T12:14:59Z",
+        "open_issues": 198,
+        "last_commit": "2026-12-10T15:06:24Z",
         "latest_release": "0.4.0",
         "latest_release_date": "2026-08-13T15:02:47Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 4,
-          "last_week": 50,
-          "last_month": 144
+          "last_day": 2,
+          "last_week": 51,
+          "last_month": 143
         },
         "version": "0.4.0",
         "requires_python": ">=3.10",
@@ -810,15 +810,15 @@
         "release_date": "2026-08-13T14:28:59"
       },
       "codecov": {
-        "coverage": 97.42,
+        "coverage": 98.73,
         "active": true,
         "branch": "main"
       }
     },
     "tabicl": {
       "github": {
-        "stars": 1541,
-        "forks": 211,
+        "stars": 1542,
+        "forks": 213,
         "watchers": 17,
         "open_issues": 45,
         "last_commit": "2026-12-03T15:27:41Z",
@@ -827,9 +827,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 7627,
-          "last_week": 46567,
-          "last_month": 177720
+          "last_day": 6338,
+          "last_week": 46261,
+          "last_month": 177498
         },
         "version": "2.2.1",
         "requires_python": ">=3.10",
@@ -839,19 +839,19 @@
     },
     "cuml": {
       "github": {
-        "stars": 5337,
+        "stars": 5338,
         "forks": 690,
-        "watchers": 73,
-        "open_issues": 778,
-        "last_commit": "2026-12-09T20:05:14Z",
+        "watchers": 74,
+        "open_issues": 784,
+        "last_commit": "2026-12-10T21:15:54Z",
         "latest_release": "v26.12.00",
         "latest_release_date": "2026-12-09T20:05:15Z"
       },
       "pypi": {
         "downloads": {
-          "last_day": 22,
-          "last_week": 146,
-          "last_month": 622
+          "last_day": 10,
+          "last_week": 136,
+          "last_month": 604
         },
         "version": "0.6.1.post1",
         "requires_python": "",
@@ -876,9 +876,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 13626,
-          "last_week": 79149,
-          "last_month": 316299
+          "last_day": 14739,
+          "last_week": 79529,
+          "last_month": 317709
         },
         "version": "0.17.4",
         "requires_python": ">=3.10",
@@ -898,9 +898,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 3,
-          "last_week": 11,
-          "last_month": 46
+          "last_day": 2,
+          "last_week": 13,
+          "last_month": 47
         },
         "version": "0.1.13",
         "requires_python": ">=3.11",
@@ -925,9 +925,9 @@
       },
       "pypi": {
         "downloads": {
-          "last_day": 52,
-          "last_week": 281,
-          "last_month": 2283
+          "last_day": 22,
+          "last_week": 234,
+          "last_month": 2147
         },
         "version": "1.5.1",
         "requires_python": ">=3.11",
